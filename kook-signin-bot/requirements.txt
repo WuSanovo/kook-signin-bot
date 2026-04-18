@@ -1,0 +1,23 @@
+# 机器人相关
+amiyabot==2.10.0
+khl.py==0.3.25
+python-socketio==5.11.0
+
+# Web框架
+flask==3.0.3
+flask-sqlalchemy==3.1.1
+flask-login==0.6.3
+flask-wtf==1.2.1
+flask-cors==4.0.1
+
+# 数据库
+sqlalchemy==2.0.31
+pymysql==1.1.1
+sqlite3
+
+# 其他
+python-dotenv==1.0.1
+pillow==10.3.0
+qrcode==7.4.2
+pytz==2024.1
+requests==2.31.0
